@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+void logicalOperations(int a, int b, int c, int d);
+
+int main()
+{
+    int a = 10, b = 4, c = 10, d = 20;
+
+    logicalOperations(a, b, c, d);
+
+    return 0;
+}
+
+void logicalOperations(int a, int b, int c, int d)
+{
+    if (a > b && c == d)
+        printf("a is greater than b AND c is equal to d\n");
+    else
+        printf("AND condition not satisfied\n");
+
+    if (a > b || c == d)
+        printf("a is greater than b OR c is equal to d\n");
+    else
+        printf("Neither a is greater than b nor c is equal to d\n");
+}
